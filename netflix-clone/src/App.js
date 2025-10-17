@@ -1,9 +1,10 @@
-import "./App.css";
+//import "./App.css";
+import Home from "./Pages/Home/Home";
 
 function App() {
   return (
-    <div className="App">
-      <h1>Netflix-Clone</h1>
+    <div className="">
+      <Home />
     </div>
   );
 }
