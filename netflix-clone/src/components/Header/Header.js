@@ -15,7 +15,7 @@ const Header = () => {
               <li>
                 <img src={NetflixLogo} alt="NetflixLogo" width="100"></img>
               </li>
-              {/* <li>Netflix</li> */}
+              <li>Netflix</li>
               <li>Home</li>
               <li>TVShows</li>
               <li>Movies</li>
