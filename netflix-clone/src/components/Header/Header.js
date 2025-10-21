@@ -5,6 +5,7 @@ import SearchIcon from "@mui/icons-material/Search";
 import NotificationsIcon from "@mui/icons-material/Notifications";
 import AccountBoxIcon from "@mui/icons-material/AccountBox";
 import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDown";
+
 const Header = () => {
   return (
     <div>
@@ -12,8 +13,10 @@ const Header = () => {
         <div className="header_container">
           <nav className="header_left">
             <ul>
-              <li>
-                <img src={NetflixLogo} alt="NetflixLogo" width="100"></img>
+              <li className="logo-item">
+                <img src={NetflixLogo} alt="Netflix Logo" width="100" />
+                {/* <span>Netflix</span>{" "} */}
+                {/* Move "Netflix" text into the logo item */}
               </li>
               <li>Netflix</li>
               <li>Home</li>
