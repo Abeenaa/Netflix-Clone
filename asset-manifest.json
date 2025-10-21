@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Netflix-Clone/static/css/main.d87fabe6.css",
+    "main.js": "/Netflix-Clone/static/js/main.2302db97.js",
+    "static/media/NetflixLogo.jpg": "/Netflix-Clone/static/media/NetflixLogo.9438a897d099a8afdd8b.jpg",
+    "index.html": "/Netflix-Clone/index.html",
+    "main.d87fabe6.css.map": "/Netflix-Clone/static/css/main.d87fabe6.css.map",
+    "main.2302db97.js.map": "/Netflix-Clone/static/js/main.2302db97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d87fabe6.css",
+    "static/js/main.2302db97.js"
+  ]
+}
